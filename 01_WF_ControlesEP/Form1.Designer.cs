@@ -131,7 +131,7 @@
             textBox_CodePostal.Size = new Size(100, 23);
             textBox_CodePostal.TabIndex = 3;
             textBox_CodePostal.Tag = "Code";
-            textBox_CodePostal.Validating += textBox_CodePostal_Validating;
+            textBox_CodePostal.Validating += TextBox_CodePostal_Validating;
             // 
             // btn_Valider
             // 
@@ -141,7 +141,7 @@
             btn_Valider.TabIndex = 4;
             btn_Valider.Text = "Valider";
             btn_Valider.UseVisualStyleBackColor = true;
-            btn_Valider.Click += btn_Valider_Click;
+            btn_Valider.Click += Btn_Valider_Click;
             // 
             // btn_Effacer
             // 

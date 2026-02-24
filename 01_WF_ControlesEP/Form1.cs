@@ -171,7 +171,7 @@ namespace _01_WF_ControlesEP
             }
         }
 
-        private void textBox_CodePostal_Validating(object sender, CancelEventArgs e)
+        private void TextBox_CodePostal_Validating(object sender, CancelEventArgs e)
         {
             try
             {
@@ -207,14 +207,14 @@ namespace _01_WF_ControlesEP
             }
         }
 
-        private void btn_Valider_Click(object sender, EventArgs e)
+        private void Btn_Valider_Click(object sender, EventArgs e)
         {
             // Vérifie que tous les champs sont valides.
             if (this.ValidateChildren())
             {
                 Achat nouvelAchat = new Achat(textBox_Nom.Text, dateValidee, montantValide, textBox_CodePostal.Text);
                 Form_validation validation = new Form_validation(nouvelAchat);
-                DialogResult resultat= validation.ShowDialog();
+                validation.ShowDialog();
             }
             else
             {
