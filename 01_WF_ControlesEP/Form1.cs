@@ -1,7 +1,9 @@
 using _01_CL_Achat;
+using _01_CL_Api_Client;
 using _01_CL_RegleDeControle;
 using _01_WF_Validation;
 using System.ComponentModel;
+using System.Text.Json;
 
 namespace _01_WF_ControlesEP
 {
@@ -207,14 +209,36 @@ namespace _01_WF_ControlesEP
             }
         }
 
-        private void Btn_Valider_Click(object sender, EventArgs e)
+        private async void Btn_Valider_Click(object sender, EventArgs e)
         {
             // Vérifie que tous les champs sont valides.
             if (this.ValidateChildren())
             {
                 Achat nouvelAchat = new Achat(textBox_Nom.Text, dateValidee, montantValide, textBox_CodePostal.Text);
+
+
+                Uri result = await ApiClient.CreateAchatAsync(nouvelAchat);
+
+                /*string monJson = JsonSerializer.Serialize<Achat>(nouvelAchat);
+
+                Uri result = await ApiClient.CreateAchatAsyncFromJson(monJson);*/
+
+                /*
+                // Requête POST vers l'API
+                _01_Api_Rest.Models.Achat apiAchat = new()
+                {
+                    Id = "",
+                    Nom = nouvelAchat.Nom,
+                    Date = nouvelAchat.Date,
+                    Montant = nouvelAchat.Montant,
+                    CodePostal = nouvelAchat.CodePostal
+                };
+
+                Uri result = await ApiClient.CreateAchatAsync(apiAchat);*/
+
                 Form_validation validation = new Form_validation(nouvelAchat);
                 validation.ShowDialog();
+
             }
             else
             {

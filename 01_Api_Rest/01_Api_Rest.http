@@ -1,0 +1,6 @@
+@_01_Api_Rest_HostAddress = http://localhost:5009
+
+GET {{_01_Api_Rest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

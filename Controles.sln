@@ -11,6 +11,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "01_WF_ControlesEP", "01_WF_
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "01_WF_Validation", "01_WF_Validation\01_WF_Validation.csproj", "{3EC52317-07C8-4588-B325-53BC0F2FF025}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "01_Api_Rest", "01_Api_Rest\01_Api_Rest.csproj", "{EA1F73A7-CDF3-48F3-8A50-B80C4FDB2A79}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01_CL_Api_Client", "01_CL_Api_Client\01_CL_Api_Client.csproj", "{1B17AF49-1DC3-40B6-80A0-D53EB580F41C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +37,14 @@ Global
 		{3EC52317-07C8-4588-B325-53BC0F2FF025}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3EC52317-07C8-4588-B325-53BC0F2FF025}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3EC52317-07C8-4588-B325-53BC0F2FF025}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA1F73A7-CDF3-48F3-8A50-B80C4FDB2A79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA1F73A7-CDF3-48F3-8A50-B80C4FDB2A79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA1F73A7-CDF3-48F3-8A50-B80C4FDB2A79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA1F73A7-CDF3-48F3-8A50-B80C4FDB2A79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B17AF49-1DC3-40B6-80A0-D53EB580F41C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B17AF49-1DC3-40B6-80A0-D53EB580F41C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B17AF49-1DC3-40B6-80A0-D53EB580F41C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B17AF49-1DC3-40B6-80A0-D53EB580F41C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
